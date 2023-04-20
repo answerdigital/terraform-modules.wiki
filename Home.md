@@ -1,1 +1,5 @@
-Welcome to the terraform-modules documentation!
+Welcome to the Terraform modules documentation!
+
+## Conventions
+
+* [[Terraform module structure]]
