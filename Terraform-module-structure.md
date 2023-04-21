@@ -8,6 +8,7 @@ Modules should follow the [Standard Module Structure](https://developer.hashicor
 * `variables.tf` - Variable inputs
 * `outputs.tf` - Output definitions
 * `data.tf` - Data sources
+* `locals.tf` - Local variables
 * Either:
   * `main.tf` - All the resources in a simple module
   * `*.tf` - Logical clusters of discrete "features" within a module
