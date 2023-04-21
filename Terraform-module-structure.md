@@ -12,3 +12,5 @@ Modules should follow the [Standard Module Structure](https://developer.hashicor
 * Either:
   * `main.tf` - All the resources in a simple module
   * `*.tf` - Logical clusters of discrete "features" within a module
+
+Unlike the terraform documentation, we don't suggest creating a base set of files even if they're empty - just omit that file until it's needed.
