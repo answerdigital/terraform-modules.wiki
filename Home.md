@@ -1,5 +1,9 @@
 Welcome to the Terraform modules documentation!
 
-## Conventions
+## Using modules in this repo
+
+* [[Dependabot]]
+
+## Maintaining modules in this repo
 
 * [[Terraform module structure]]
